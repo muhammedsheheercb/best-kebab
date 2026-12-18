@@ -1,0 +1,328 @@
+{
+  "kebab": {
+    "src": "/explode/kebab.webp",
+    "w": 1000,
+    "h": 863,
+    "cx": 0.5,
+    "cy": 0.4927
+  },
+  "kebab-bits": [
+    {
+      "src": "/explode/kebab-bits-00.webp",
+      "w": 263,
+      "h": 177,
+      "cx": 0.6079,
+      "cy": 0.8452
+    },
+    {
+      "src": "/explode/kebab-bits-01.webp",
+      "w": 236,
+      "h": 166,
+      "cx": 0.8652,
+      "cy": 0.8517
+    },
+    {
+      "src": "/explode/kebab-bits-02.webp",
+      "w": 118,
+      "h": 118,
+      "cx": 0.5371,
+      "cy": 0.1206
+    },
+    {
+      "src": "/explode/kebab-bits-03.webp",
+      "w": 118,
+      "h": 118,
+      "cx": 0.6475,
+      "cy": 0.1206
+    },
+    {
+      "src": "/explode/kebab-bits-04.webp",
+      "w": 118,
+      "h": 118,
+      "cx": 0.6475,
+      "cy": 0.2849
+    },
+    {
+      "src": "/explode/kebab-bits-05.webp",
+      "w": 118,
+      "h": 118,
+      "cx": 0.5371,
+      "cy": 0.2849
+    },
+    {
+      "src": "/explode/kebab-bits-06.webp",
+      "w": 123,
+      "h": 118,
+      "cx": 0.0913,
+      "cy": 0.8605
+    },
+    {
+      "src": "/explode/kebab-bits-07.webp",
+      "w": 123,
+      "h": 120,
+      "cx": 0.2349,
+      "cy": 0.859
+    },
+    {
+      "src": "/explode/kebab-bits-08.webp",
+      "w": 124,
+      "h": 119,
+      "cx": 0.3809,
+      "cy": 0.8597
+    },
+    {
+      "src": "/explode/kebab-bits-09.webp",
+      "w": 110,
+      "h": 117,
+      "cx": 0.1299,
+      "cy": 0.649
+    },
+    {
+      "src": "/explode/kebab-bits-10.webp",
+      "w": 117,
+      "h": 128,
+      "cx": 0.0767,
+      "cy": 0.5218
+    },
+    {
+      "src": "/explode/kebab-bits-11.webp",
+      "w": 129,
+      "h": 115,
+      "cx": 0.2095,
+      "cy": 0.5138
+    },
+    {
+      "src": "/explode/kebab-bits-12.webp",
+      "w": 135,
+      "h": 109,
+      "cx": 0.2632,
+      "cy": 0.6592
+    },
+    {
+      "src": "/explode/kebab-bits-13.webp",
+      "w": 146,
+      "h": 95,
+      "cx": 0.6338,
+      "cy": 0.4804
+    },
+    {
+      "src": "/explode/kebab-bits-14.webp",
+      "w": 144,
+      "h": 94,
+      "cx": 0.6328,
+      "cy": 0.6279
+    },
+    {
+      "src": "/explode/kebab-bits-15.webp",
+      "w": 142,
+      "h": 98,
+      "cx": 0.4854,
+      "cy": 0.6265
+    },
+    {
+      "src": "/explode/kebab-bits-16.webp",
+      "w": 142,
+      "h": 94,
+      "cx": 0.4854,
+      "cy": 0.4826
+    },
+    {
+      "src": "/explode/kebab-bits-17.webp",
+      "w": 123,
+      "h": 123,
+      "cx": 0.9204,
+      "cy": 0.2987
+    },
+    {
+      "src": "/explode/kebab-bits-18.webp",
+      "w": 123,
+      "h": 124,
+      "cx": 0.8032,
+      "cy": 0.2994
+    },
+    {
+      "src": "/explode/kebab-bits-19.webp",
+      "w": 104,
+      "h": 125,
+      "cx": 0.3311,
+      "cy": 0.5196
+    },
+    {
+      "src": "/explode/kebab-bits-20.webp",
+      "w": 121,
+      "h": 120,
+      "cx": 0.9204,
+      "cy": 0.125
+    },
+    {
+      "src": "/explode/kebab-bits-21.webp",
+      "w": 123,
+      "h": 124,
+      "cx": 0.8032,
+      "cy": 0.125
+    },
+    {
+      "src": "/explode/kebab-bits-22.webp",
+      "w": 95,
+      "h": 129,
+      "cx": 0.0659,
+      "cy": 0.1243
+    },
+    {
+      "src": "/explode/kebab-bits-23.webp",
+      "w": 92,
+      "h": 126,
+      "cx": 0.3916,
+      "cy": 0.3096
+    },
+    {
+      "src": "/explode/kebab-bits-24.webp",
+      "w": 85,
+      "h": 125,
+      "cx": 0.2271,
+      "cy": 0.3089
+    },
+    {
+      "src": "/explode/kebab-bits-25.webp",
+      "w": 81,
+      "h": 133,
+      "cx": 0.314,
+      "cy": 0.1199
+    },
+    {
+      "src": "/explode/kebab-bits-26.webp",
+      "w": 78,
+      "h": 132,
+      "cx": 0.1504,
+      "cy": 0.1206
+    },
+    {
+      "src": "/explode/kebab-bits-27.webp",
+      "w": 89,
+      "h": 129,
+      "cx": 0.1401,
+      "cy": 0.3074
+    },
+    {
+      "src": "/explode/kebab-bits-28.webp",
+      "w": 79,
+      "h": 128,
+      "cx": 0.2329,
+      "cy": 0.1221
+    },
+    {
+      "src": "/explode/kebab-bits-29.webp",
+      "w": 88,
+      "h": 131,
+      "cx": 0.3994,
+      "cy": 0.1243
+    },
+    {
+      "src": "/explode/kebab-bits-30.webp",
+      "w": 82,
+      "h": 133,
+      "cx": 0.3125,
+      "cy": 0.3118
+    },
+    {
+      "src": "/explode/kebab-bits-31.webp",
+      "w": 82,
+      "h": 131,
+      "cx": 0.0596,
+      "cy": 0.3132
+    },
+    {
+      "src": "/explode/kebab-bits-32.webp",
+      "w": 84,
+      "h": 192,
+      "cx": 0.7959,
+      "cy": 0.5538
+    },
+    {
+      "src": "/explode/kebab-bits-33.webp",
+      "w": 88,
+      "h": 179,
+      "cx": 0.8652,
+      "cy": 0.5632
+    },
+    {
+      "src": "/explode/kebab-bits-34.webp",
+      "w": 82,
+      "h": 169,
+      "cx": 0.9287,
+      "cy": 0.5894
+    }
+  ],
+  "pizza": {
+    "src": "/explode/pizza.webp",
+    "w": 982,
+    "h": 980,
+    "cx": 0.498,
+    "cy": 0.499
+  },
+  "burger": [
+    {
+      "src": "/explode/burger-hd-00.webp",
+      "w": 495,
+      "h": 182,
+      "cx": 0.4978,
+      "cy": 0.1035,
+      "pixelWidth": 743,
+      "pixelHeight": 273
+    },
+    {
+      "src": "/explode/burger-hd-01.webp",
+      "w": 531,
+      "h": 156,
+      "cx": 0.5007,
+      "cy": 0.2764,
+      "pixelWidth": 831,
+      "pixelHeight": 244
+    },
+    {
+      "src": "/explode/burger-hd-02.webp",
+      "w": 474,
+      "h": 122,
+      "cx": 0.5,
+      "cy": 0.4131,
+      "pixelWidth": 733,
+      "pixelHeight": 188
+    },
+    {
+      "src": "/explode/burger-hd-03.webp",
+      "w": 444,
+      "h": 125,
+      "cx": 0.4913,
+      "cy": 0.5322,
+      "pixelWidth": 2121,
+      "pixelHeight": 597
+    },
+    {
+      "src": "/explode/burger-hd-04.webp",
+      "w": 518,
+      "h": 168,
+      "cx": 0.4927,
+      "cy": 0.646,
+      "pixelWidth": 2131,
+      "pixelHeight": 690
+    },
+    {
+      "src": "/explode/burger-hd-05.webp",
+      "w": 476,
+      "h": 162,
+      "cx": 0.4985,
+      "cy": 0.7622,
+      "pixelWidth": 751,
+      "pixelHeight": 256
+    },
+    {
+      "src": "/explode/burger-hd-06.webp",
+      "w": 493,
+      "h": 138,
+      "cx": 0.4978,
+      "cy": 0.9146,
+      "pixelWidth": 762,
+      "pixelHeight": 214
+    }
+  ]
+}
